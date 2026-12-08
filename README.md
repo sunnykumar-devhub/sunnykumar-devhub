@@ -1,6 +1,6 @@
 <h1 align="left">Hi, I'm Sunny Kumar 👋</h1>
 
-**Software Development Engineer I (Frontend) at Codebucket Solutions** · Patna, India
+**Software Development Engineer I (Frontend) at Codebucket Solutions** · India
 
 I build fast, role-based web apps with **React, Next.js and TypeScript**, across SaaS, EdTech and GovTech. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for 4 production enterprise applications.
 
