@@ -8,6 +8,8 @@ I build fast, role-based web apps with **React, Next.js and TypeScript**, across
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sunnykumar--devhub-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunnykumar-devhub)
 [![Email](https://img.shields.io/badge/Email-sunnykumar91728%40gmail.com-60a5fa?style=flat&logo=gmail&logoColor=white)](mailto:sunnykumar91728@gmail.com)
 
+[Download résumé (PDF)](https://sunnykdev.vercel.app/Sunny_Kumar_Resume.pdf) · [X](https://x.com/thesunnyk)
+
 ---
 
 ### 🛠️ What I work on
@@ -21,18 +23,19 @@ I build fast, role-based web apps with **React, Next.js and TypeScript**, across
 
 | Project | Domain | Highlights |
 |---|---|---|
-| **Influency Dashboard** | MarTech SaaS | Role-based dashboards for Brands, Influencers and Admins · RTK Query caching · Cashfree · Socket.IO chat |
-| **Education Connect** | EdTech LMS | Dashboards for 4 user roles · secure PDF and video viewer · OTP login with token renewal |
-| **Bihar Sanskrit Shiksha Board Portal** | GovTech (Next.js) | Multi-step registration · document verification · Razorpay payments and invoices |
-| **Bhumi Rupantaran** | GovTech | Land conversion wizard with Zod · citizen and officer interfaces · 100K+ records |
+| [**Influency Dashboard**](https://sunnykdev.vercel.app/projects/influency) | MarTech SaaS | Role-based dashboards for Brands, Influencers and Admins · RTK Query caching · Cashfree · Socket.IO chat |
+| [**Education Connect**](https://sunnykdev.vercel.app/projects/education-connect) | EdTech LMS | Dashboards for 4 user roles · secure PDF and video viewer · OTP login with token renewal |
+| [**Bihar Sanskrit Shiksha Board Portal**](https://sunnykdev.vercel.app/projects/bssb) | GovTech (Next.js) | Multi-step registration · document verification · Razorpay payments and invoices |
+| [**Bhumi Rupantaran**](https://sunnykdev.vercel.app/projects/bhumi-rupantaran) | GovTech | Land conversion wizard with Zod · citizen and officer interfaces · 100K+ records |
 
-<sub>Company projects; their codebases are private. More on my <a href="https://sunnykdev.vercel.app/projects">portfolio</a>.</sub>
+The links above lead to case studies describing my contributions to each company project.
 
 ### 🧪 Personal projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**My_Portfolio**](https://github.com/sunnykumar-devhub/My_Portfolio) | My portfolio site, [sunnykdev.vercel.app](https://sunnykdev.vercel.app) | Next.js · TypeScript · MUI · Framer Motion |
+| [**My_Portfolio**](https://github.com/sunnykumar-devhub/My_Portfolio) | My portfolio site, [sunnykdev.vercel.app](https://sunnykdev.vercel.app) | Next.js App Router · TypeScript · CSS Modules |
+| [**Job Application Tracker**](https://github.com/sunnykumar-devhub/job-application-tracker) | Tracks applications and their status. Includes tests with Vitest, React Testing Library and MSW. | React · TypeScript · Redux Toolkit · RTK Query |
 | [**TaskTracker**](https://github.com/sunnykumar-devhub/TaskTracker) | Role-based task tracker with Admin and Developer dashboards and a drag-and-drop board | React · Redux Toolkit · React DnD · Chart.js |
 | [**SSR Styles**](https://github.com/sunnykumar-devhub/SSR_Frontend) | Full-stack fashion e-commerce: [storefront](https://github.com/sunnykumar-devhub/SSR_Frontend), [admin panel](https://github.com/sunnykumar-devhub/SSRAdmin) and [REST API](https://github.com/sunnykumar-devhub/SSRStyles) | React · Node.js · Express · MongoDB · JWT |
 | [**Healthcare Dashboard**](https://github.com/sunnykumar-devhub/healthcare_dashboard) | Patient health dashboard UI with calendar, schedule and activity chart | React · Material UI · Recharts |
