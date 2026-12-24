@@ -4,11 +4,11 @@
 
 I build fast, role-based web apps with **React, Next.js and TypeScript**, across SaaS, EdTech and GovTech. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for 4 production enterprise applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sunnykdev.vercel.app-34d399?style=flat&logo=vercel&logoColor=white)](https://sunnykdev.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sunnyk.pages.dev-34d399?style=flat&logo=cloudflarepages&logoColor=white)](https://sunnyk.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sunnykumar--devhub-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunnykumar-devhub)
 [![Email](https://img.shields.io/badge/Email-sunnykumar91728%40gmail.com-60a5fa?style=flat&logo=gmail&logoColor=white)](mailto:sunnykumar91728@gmail.com)
 
-[Download résumé (PDF)](https://sunnykdev.vercel.app/Sunny_Kumar_Resume.pdf) · [X](https://x.com/thesunnyk)
+[Download résumé (PDF)](https://sunnyk.pages.dev/Sunny_Kumar_Resume.pdf) · [X](https://x.com/thesunnyk)
 
 ---
 
@@ -23,10 +23,10 @@ I build fast, role-based web apps with **React, Next.js and TypeScript**, across
 
 | Project | Domain | Highlights |
 |---|---|---|
-| [**Influency Dashboard**](https://sunnykdev.vercel.app/projects/influency) | MarTech SaaS | Role-based dashboards for Brands, Influencers and Admins · RTK Query caching · Cashfree · Socket.IO chat |
-| [**Education Connect**](https://sunnykdev.vercel.app/projects/education-connect) | EdTech LMS | Dashboards for 4 user roles · secure PDF and video viewer · OTP login with token renewal |
-| [**Bihar Sanskrit Shiksha Board Portal**](https://sunnykdev.vercel.app/projects/bssb) | GovTech (Next.js) | Multi-step registration · document verification · Razorpay payments and invoices |
-| [**Bhumi Rupantaran**](https://sunnykdev.vercel.app/projects/bhumi-rupantaran) | GovTech | Land conversion wizard with Zod · citizen and officer interfaces · 100K+ records |
+| [**Influency Dashboard**](https://sunnyk.pages.dev/work/influency-dashboard) | MarTech SaaS | Role-based dashboards for Brands, Influencers and Admins · RTK Query caching · Cashfree · Socket.IO chat |
+| [**Education Connect**](https://sunnyk.pages.dev/work/education-connect) | EdTech LMS | Dashboards for 4 user roles · secure PDF and video viewer · OTP login with token renewal |
+| [**Bihar Sanskrit Shiksha Board Portal**](https://sunnyk.pages.dev/work/bssb) | GovTech (Next.js) | Multi-step registration · document verification · Razorpay payments and invoices |
+| [**Bhumi Rupantaran**](https://sunnyk.pages.dev/work/land-conversion-portal) | GovTech | Land conversion wizard with Zod · citizen and officer interfaces · 100K+ records |
 
 The links above lead to case studies describing my contributions to each company project.
 
@@ -34,7 +34,7 @@ The links above lead to case studies describing my contributions to each company
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**My_Portfolio**](https://github.com/sunnykumar-devhub/My_Portfolio) | My portfolio site, [sunnykdev.vercel.app](https://sunnykdev.vercel.app) | Next.js App Router · TypeScript · CSS Modules |
+| [**My_Portfolio**](https://sunnyk.pages.dev) | My portfolio site, [sunnyk.pages.dev](https://sunnyk.pages.dev) | Next.js App Router · TypeScript · CSS Modules |
 | [**Job Application Tracker**](https://github.com/sunnykumar-devhub/job-application-tracker) | Tracks applications and their status. Includes tests with Vitest, React Testing Library and MSW. | React · TypeScript · Redux Toolkit · RTK Query |
 | [**TaskTracker**](https://github.com/sunnykumar-devhub/TaskTracker) | Role-based task tracker with Admin and Developer dashboards and a drag-and-drop board | React · Redux Toolkit · React DnD · Chart.js |
 | [**SSR Styles**](https://github.com/sunnykumar-devhub/SSR_Frontend) | Full-stack fashion e-commerce: [storefront](https://github.com/sunnykumar-devhub/SSR_Frontend), [admin panel](https://github.com/sunnykumar-devhub/SSRAdmin) and [REST API](https://github.com/sunnykumar-devhub/SSRStyles) | React · Node.js · Express · MongoDB · JWT |
