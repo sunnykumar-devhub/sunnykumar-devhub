@@ -2,7 +2,7 @@
 
 **Software Development Engineer I (Frontend) at Codebucket Solutions** · India
 
-I build fast, role-based web apps with **React, Next.js and TypeScript**, across SaaS, EdTech and GovTech. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for 4 production enterprise applications.
+I build fast, role-based web apps with **React, Next.js and TypeScript**, across SaaS, EdTech and GovTech. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for production applications with role-based dashboards, multi-step forms and payments.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sunnyk.pages.dev-34d399?style=flat&logo=cloudflarepages&logoColor=white)](https://sunnyk.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sunnykumar--devhub-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sunnykumar-devhub)
@@ -14,19 +14,19 @@ I build fast, role-based web apps with **React, Next.js and TypeScript**, across
 
 ### 🛠️ What I work on
 
-- **Role-based dashboards**: separate experiences for brands, admins, students and officers, with protected routes and per-role permissions
+- **Role-based dashboards**: separate experiences for businesses, creators, schools, mentors, students and admins, with protected routes and per-role permissions
 - **State and data**: Redux Toolkit and RTK Query for caching, cache invalidation and server state
 - **Payments and auth**: Razorpay and Cashfree integrations, JWT and OTP login with token renewal
-- **Performance**: code splitting, lazy loading, memoization and server-side pagination over 100K+ records
+- **Performance**: code splitting, lazy loading and server-side pagination
 
 ### 🚀 Production work
 
 | Project | Domain | Highlights |
 |---|---|---|
-| [**Influency Dashboard**](https://sunnyk.pages.dev/work/influency-dashboard) | MarTech SaaS | Role-based dashboards for Brands, Influencers and Admins · RTK Query caching · Cashfree · Socket.IO chat |
-| [**Education Connect**](https://sunnyk.pages.dev/work/education-connect) | EdTech LMS | Dashboards for 4 user roles · secure PDF and video viewer · OTP login with token renewal |
-| [**Bihar Sanskrit Shiksha Board Portal**](https://sunnyk.pages.dev/work/bssb) | GovTech (Next.js) | Multi-step registration · document verification · Razorpay payments and invoices |
-| [**Bhumi Rupantaran**](https://sunnyk.pages.dev/work/land-conversion-portal) | GovTech | Land conversion wizard with Zod · citizen and officer interfaces · 100K+ records |
+| [**Influency**](https://sunnyk.pages.dev/work/influency-dashboard) | MarTech SaaS | One of two core frontend engineers · business, creator and admin workspaces · build-time validator covering 222 API endpoints · Cashfree payments · Socket.IO chat |
+| [**Education Connect**](https://sunnyk.pages.dev/work/education-connect) | EdTech LMS | Sole frontend engineer · admin, mentor and student portals · four-layer access control · resumable video upload · OTP password recovery |
+| [**Bihar Sanskrit Shiksha Board Portal**](https://sunnyk.pages.dev/work/bssb) | GovTech (Next.js) | Primary frontend contributor · multi-section exam registration · payment status and retry pages · admin reports with CSV export |
+| [**Bhumi Rupantaran (Land Conversion Portal)**](https://sunnyk.pages.dev/work/land-conversion-portal) | GovTech | Primary frontend contributor · five-step citizen application with saved drafts · plot selection with area validation · payment history and reverification · certificate download |
 
 The links above lead to case studies describing my contributions to each company project.
 
@@ -34,7 +34,7 @@ The links above lead to case studies describing my contributions to each company
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**My_Portfolio**](https://sunnyk.pages.dev) | My portfolio site, [sunnyk.pages.dev](https://sunnyk.pages.dev) | Next.js App Router · TypeScript · CSS Modules |
+| [**My_Portfolio**](https://sunnyk.pages.dev) | My portfolio site, [sunnyk.pages.dev](https://sunnyk.pages.dev) | Next.js App Router · React 19 · TypeScript · Tailwind CSS |
 | [**Job Application Tracker**](https://github.com/sunnykumar-devhub/job-application-tracker) | Tracks applications and their status. Includes tests with Vitest, React Testing Library and MSW. | React · TypeScript · Redux Toolkit · RTK Query |
 | [**TaskTracker**](https://github.com/sunnykumar-devhub/TaskTracker) | Role-based task tracker with Admin and Developer dashboards and a drag-and-drop board | React · Redux Toolkit · React DnD · Chart.js |
 | [**SSR Styles**](https://github.com/sunnykumar-devhub/SSR_Frontend) | Full-stack fashion e-commerce: [storefront](https://github.com/sunnykumar-devhub/SSR_Frontend), [admin panel](https://github.com/sunnykumar-devhub/SSRAdmin) and [REST API](https://github.com/sunnykumar-devhub/SSRStyles) | React · Node.js · Express · MongoDB · JWT |
