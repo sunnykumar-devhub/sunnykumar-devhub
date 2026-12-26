@@ -2,7 +2,7 @@
 
 **Software Development Engineer I (Frontend) at Codebucket Solutions** · India
 
-I build fast, role-based web apps with **React, Next.js and TypeScript**, across SaaS, EdTech, GovTech and B2B. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for production applications with role-based dashboards, multi-step forms and payments.
+I build fast, role-based web apps with **React and Next.js**, across SaaS, EdTech, GovTech and B2B, and I use **TypeScript** in my own projects. I joined Codebucket as an intern and was promoted to SDE-I, and I've delivered frontend features for production applications with role-based dashboards, multi-step forms and payments.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sunnyk.pages.dev-34d399?style=flat&logo=cloudflarepages&logoColor=white)](https://sunnyk.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sunnykumar--devhub-0A66C2?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5LjVoNFYyMUgzek05LjUgOS41aDMuOHYxLjZjLjYtMSAxLjktMS45IDMuOC0xLjkgMyAwIDMuOSAxLjkgMy45IDQuOVYyMWgtNHYtNmMwLTEuNS0uMy0yLjYtMS44LTIuNnMtMS45IDEuMS0xLjkgMi43VjIxaC0zLjh6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/sunnykumar-devhub)
